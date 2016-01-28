@@ -37,7 +37,7 @@ Onsen UIを利用することで、Mobileアプリケーションに最適なUI�
 これもとても簡単ですね!
 
 www/temperatures.html
-```
+```html
     <ons-toolbar>
         <div class="left"><ons-back-button>戻る</ons-back-button></div>
         <div class="center">温度データ</div>
