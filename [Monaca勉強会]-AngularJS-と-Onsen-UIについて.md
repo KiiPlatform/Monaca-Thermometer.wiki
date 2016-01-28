@@ -11,6 +11,7 @@ index.htmlとscript.jsの最初の行を見てみましょう。
 AngularJSのModuleを見つけることができます。
 
 www/index.html
+
 ```html
 <!DOCTYPE HTML>
 <html ng-app="myApp">
@@ -43,6 +44,7 @@ angular.module()という関数が実際にどのようなことを行ってい�
 つぎにControllerがindex.htmlとscript.jsのどこに記述されているか探してみましょう。
 
 www/index.html
+
 ```html
 ...
 <body ng-controller="AppCtrl">
@@ -52,6 +54,7 @@ www/index.html
 ```
 
 www/script.js
+
 ```javascript
 app.controller("AppCtrl", ["$scope", function($scope){
 ...
@@ -69,20 +72,23 @@ View(HTML)から発生したイベントを処理したり、Viewに表示する
 
 ## AngularJSのScope
 Controllerの説明のところで、
+
 ```javascript
 ["$scope", function($scope){..
 ```
+
 というのが出てきました。これは何でしょうか。
 [AngularJSの公式のサイト](https://docs.angularjs.org/guide/concepts)では
 
 > context where the model is stored so that controllers, directives and expressions can access it
 
 と説明されています。
-controllersはもうわかりますね。model, directives, expressionsとは何でしょうか。
+controllersについては説明しました。model, directives, expressionsとは何でしょうか。
 実際の例を見てみましょう。
 
 www/login.html
-```
+
+```html
 ...
         <div>ユーザー名</div>
         <input class="text-input" ng-model="loginName" type="text"/>
@@ -95,14 +101,14 @@ www/login.html
 ...
 ```
 
-ng-model="loginName" というのがmodelです。これは紐付けられたJavascriptの中から
+`ng-model="loginName"` はmodelを定義しています。これは紐付けられたJavascriptの中から
 
 ```javascript
 var loginName = $scope.loginName;
 ```
 といった形でアクセスできます。
 
-ng-click="login(loginName, password)" はdirectiveです。これはボタンがクリックされた際に紐付けられたJavascriptの関数を実行します。
+`ng-click="login(loginName, password)"` はdirectiveです。これはボタンがクリックされた際に紐付けられたJavascriptの関数を実行します。
 
 ```javascript
 $scope.login = function(loginName, password) {
@@ -111,6 +117,7 @@ $scope.login = function(loginName, password) {
 ```
 
 別のHTMLを見てみましょう。
+
 thing-info.html
 
 ```html
