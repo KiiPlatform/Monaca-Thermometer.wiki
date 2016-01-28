@@ -22,6 +22,7 @@ Onsen UIを利用することで、Mobileアプリケーションに最適なUI�
 [ons-navigator](http://ja.onsen.io/guide/overview.html#PageNavigation) を使用します。
 [こちらの例] (https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L66)
 のようにmyNavigator.pushPage()をコールするだけで画面遷移ができます。
+
 とても簡単ですね!
 
 なお、myNavigatorという変数名は、index.htmlにons-navigatorのvar属性として定義されています。
@@ -34,6 +35,7 @@ Onsen UIを利用することで、Mobileアプリケーションに最適なUI�
 
 また、前の画面に戻る機能は、ons-toolbarにons-back-buttonを配置して実現しています。
 (htmlに組み込み済みのため、勉強会では実装は不要です。)
+
 これもとても簡単ですね!
 
 www/temperatures.html
