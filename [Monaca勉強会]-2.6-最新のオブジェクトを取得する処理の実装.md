@@ -6,4 +6,4 @@
 
 [ガイドドキュメント](http://documentation.kii.com/ja/guides/javascript/managing-data/object-storages/retrieving/)
 
-ガイドでをKiiObjectのインスタンスをIDから生成していますが、このプログラムではクエリですでにKiiObjectのインスタンスが生成されていますので、引数で渡されたKiiObjectから直接`refersh()`メソッドをコールしましょう。
+ガイドではKiiObjectのインスタンスをIDから生成していますが、このプログラムではクエリですでにKiiObjectのインスタンスが生成されていますので、引数で渡されたKiiObjectから直接`refersh()`メソッドをコールしましょう。
