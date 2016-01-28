@@ -101,14 +101,15 @@ www/login.html
 ...
 ```
 
-`ng-model="loginName"` はmodelを定義しています。これは紐付けられたJavascriptの中から
+`ng-model="loginName"` はmodelを定義しています。これによって紐付けられたJavascriptの中から
 
 ```javascript
 var loginName = $scope.loginName;
 ```
 といった形でアクセスできます。
 
-`ng-click="login(loginName, password)"` はdirectiveです。これはボタンがクリックされた際に紐付けられたJavascriptの関数を実行します。
+`ng-click="login(loginName, password)"` はdirectiveです。
+この例ではボタンがクリックされた際に紐付けられたJavascriptの関数を実行します。
 
 ```javascript
 $scope.login = function(loginName, password) {
@@ -116,7 +117,7 @@ $scope.login = function(loginName, password) {
 }
 ```
 
-別のHTMLを見てみましょう。
+expressionについては別のHTMLを見てみましょう。
 
 thing-info.html
 
@@ -127,4 +128,4 @@ thing-info.html
 ...
 ```
 
-expressionは{{}}で囲むことでHTMLから$scopeで定義されたオブジェクトを参照することができます。
+{{}}で囲むことでHTMLから$scopeで定義されたオブジェクトを参照することができます。
