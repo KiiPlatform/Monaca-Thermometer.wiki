@@ -1,7 +1,7 @@
 [修正する箇所] (https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L89)
 
 Edisonで動作するプログラムはThingスコープの'temperatures'という名前のバケットに温度データを保存しています。
-温度データは1分ごとに更新され、一時間ごとに新しいオブジェクトが作成されます。
+温度データは1分ごとに更新され、1時間ごとに新しいオブジェクトが作成されます。
 
 // TODO: 図を挿入する。
 
