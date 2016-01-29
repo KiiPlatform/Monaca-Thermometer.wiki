@@ -60,6 +60,5 @@ active (running) 状態でエラーがないことを確認しましょう。
 
 developer.kii.com のデータブラウザで確認します。
 
-![](https://drive.google.com/file/d/0B3hEvo_AAcJoVnZwU1pNZUlVTEk/view?usp=sharing)
-
+[確認方法] (https://drive.google.com/file/d/0B3hEvo_AAcJoVnZwU1pNZUlVTEk/view?usp=sharing)
 
