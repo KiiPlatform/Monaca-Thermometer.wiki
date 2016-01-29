@@ -23,6 +23,9 @@ cd thermal-monitor
 vi app.json
 ```
 
+viで接続先の情報を編集します。
+(viを利用したことがない方は講師を呼んでください。)
+
 ```json
 {
     "ID" : "Kii CloudのアプリケーションのID",
@@ -30,3 +33,34 @@ vi app.json
     "SITE" : "JP"
 }
 ```
+
+### デーモンの再起動
+
+設定変更を反映させるためにデーモンを再起動させます。
+
+```shell
+systemctl restart thermal-monitor
+```
+
+デーモンの状態を確認
+
+```shell
+systemctl status thermal-monitor
+● thermal-monitor.service - Thermal monitoring/logging service
+   Loaded: loaded (/lib/systemd/system/thermal-monitor.service; enabled)
+   Active: active (running) since Fri 2016-01-29 03:28:51 UTC; 10s ago
+ Main PID: 389 (node)
+   CGroup: /system.slice/thermal-monitor.service
+           └─389 node main.js
+```
+
+active (running) 状態でエラーがないことを確認しましょう。
+
+### Kii Cloudのコンソールで温度データを確認
+
+developer.kii.com のデータブラウザで確認します。
+
+![](https://www.evernote.com/l/AFJRvNhCIW9OIr9iK2GdUGLUuEEzVxWlArgB/image.png)
+
+
+
