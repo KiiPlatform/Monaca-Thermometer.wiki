@@ -1,5 +1,5 @@
 チュートリアル用のプロジェクトをMonacaの新規プロジェクトとしてインポートします。
-以下のURLを指定します。
+新規プロジェクト -> Import Project を選択して以下のURLを指定します。
 
 https://github.com/KiiPlatform/Monaca-Thermometer/archive/tutorial.zip
 
