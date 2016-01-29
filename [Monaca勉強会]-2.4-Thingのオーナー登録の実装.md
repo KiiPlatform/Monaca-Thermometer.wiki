@@ -1,6 +1,6 @@
 [修正する箇所] (https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L79)
 
-オーナーの登録処理は、`KiiThing.registerOwnerWithVendorThingID()｀メソッドを利用します。
+オーナーの登録処理は、`KiiThing.registerOwnerWithVendorThingID()`メソッドを利用します。
 
 [ガイドドキュメント](http://documentation.kii.com/ja/guides/thingifsdk/thingsdk/thing-client/managing-owner/#javascript_3)
 
