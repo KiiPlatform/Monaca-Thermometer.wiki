@@ -18,11 +18,14 @@ ssh root@{IPアドレス}
 
 ### 接続先アプリケーションの変更
 
+
 ```shell
+rm data.json
 cd thermal-monitor
 vi app.json
 ```
 
+data.jsonを削除し、
 viで接続先の情報を編集します。
 (viを利用したことがない方は講師を呼んでください。)
 
