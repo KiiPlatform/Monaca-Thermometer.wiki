@@ -33,6 +33,7 @@ viで接続先の情報を編集します。
     "SITE" : "JP"
 }
 ```
+[IDとKEYの確認方法](http://documentation.kii.com/ja/guides/devportal/application_console/#アプリの設定)
 
 ### デーモンの再起動
 
