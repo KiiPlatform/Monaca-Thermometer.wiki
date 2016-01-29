@@ -60,7 +60,6 @@ active (running) 状態でエラーがないことを確認しましょう。
 
 developer.kii.com のデータブラウザで確認します。
 
-![](https://www.evernote.com/l/AFJRvNhCIW9OIr9iK2GdUGLUuEEzVxWlArgB/image.png)
-
+![](https://drive.google.com/file/d/0B3hEvo_AAcJoVnZwU1pNZUlVTEk/view?usp=sharing)
 
 
