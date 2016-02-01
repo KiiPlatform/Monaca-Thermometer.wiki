@@ -22,6 +22,7 @@ Edisonで動作するプログラムはThingスコープの'temperatures'とい�
 - Objectの最終更新時刻でクエリの結果をソートする際は'_modified'プロパティを利用します。
 - クエリが返す最大のアイテム数を設定するには、`KiiQuery.setLimit()`メソッドを利用します。
 
+オブジェクトの配列が取得できたら、temperatures.htmlに遷移します。
 
 ### temperatures.html の実装について
 
