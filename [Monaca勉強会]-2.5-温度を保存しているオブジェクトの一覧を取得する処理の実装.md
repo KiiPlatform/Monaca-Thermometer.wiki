@@ -14,3 +14,6 @@ Edisonで動作するプログラムはThingスコープの'temperatures'とい�
 実装のコツ:
 - Objectの最終更新時刻でクエリの結果をソートする際は'_modified'プロパティを利用します。
 - クエリが返す最大のアイテム数を設定するには、`KiiQuery.setLimit()`メソッドを利用します。
+
+
+![](https://www.evernote.com/shard/s82/sh/be94c14d-3da4-455f-b736-8d58164038c3/25af5559cff19f5269f37a78c9103695/res/cecff4db-cb87-49ed-84b2-400bf92fe79c/56aefb457e21930c5c7a1762.jpg?resizeSmall&width=832)
