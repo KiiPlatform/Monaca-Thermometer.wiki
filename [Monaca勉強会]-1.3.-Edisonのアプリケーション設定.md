@@ -41,14 +41,14 @@ viを利用したことがない場合、scpを利用してPC上のエディタ�
 
 カレントディレクトリにapp.jsonをダンロード
 ```shell
-scp root@10.5.250.154:/home/root/thermal-monitor/app.json .
+scp root@{edisonのIPアドレス}:/home/root/thermal-monitor/app.json .
 ```
 
 PC上のエディタでapp.jsonを編集
 
 Edisonに転送
 ```shell
-scp app.json root@10.5.250.154:/home/root/thermal-monitor/
+scp app.json root@{edisonのIPアドレス}:/home/root/thermal-monitor/
 ```
 
 (どちらも難しい場合は講師を呼んでください。)
