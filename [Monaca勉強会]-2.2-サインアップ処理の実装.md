@@ -1,4 +1,4 @@
-[修正する箇所](https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L70)
+[修正する箇所](https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L72)
 
 サインアップ処理は`KiiUser.register()`メソッドを利用します。
 
