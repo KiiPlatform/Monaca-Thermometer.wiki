@@ -1,8 +1,12 @@
+![](https://www.evernote.com/shard/s82/sh/7e23f0c6-b73c-4d69-98bd-528fe845b061/163c118595531d6b28620519766fb9e4/res/f2e737bb-4216-4628-92cf-1dd86d4b8bc6/skitch.png?resizeSmall&width=832)
+
 [修正する箇所](https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L72)
 
 サインアップ処理は`KiiUser.register()`メソッドを利用します。
 
 [ガイドドキュメント](http://documentation.kii.com/ja/guides/javascript/managing-users/sign-up/)
+
+登録に成功したら、thing-register.htmlに遷移します。
 
 ユーザー登録が成功したら、ユーザーコンソールで確認してみましょう。
 [ユーザーコンソールの見方] (https://drive.google.com/file/d/0B3hEvo_AAcJoaTBVMGJmQnBiTU0/view?usp=sharing)
