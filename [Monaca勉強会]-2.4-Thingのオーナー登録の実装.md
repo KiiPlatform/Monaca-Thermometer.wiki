@@ -1,4 +1,4 @@
-[修正する箇所] (https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L79)
+[修正する箇所] (https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L81)
 
 オーナーの登録処理は、`KiiThing.registerOwnerWithVendorThingID()`メソッドを利用します。
 
