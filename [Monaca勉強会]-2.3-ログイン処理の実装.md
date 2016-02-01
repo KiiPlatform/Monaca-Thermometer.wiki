@@ -7,3 +7,5 @@
 ログイン処理は `KiiUser.authenticate`メソッドを利用します。
 
 [ガイドドキュメント] (http://documentation.kii.com/ja/guides/javascript/managing-users/sign-in/)
+
+ログインが成功したら、サインアップと同様にthing-register.htmlに遷移します。
