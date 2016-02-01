@@ -17,6 +17,7 @@ Edisonで動作するプログラムはThingスコープの'temperatures'とい�
 バケットのオブジェクトをリストするには、`KiiBucket.executeQuery()`メソッドを利用します。
 
 [実装例(Promise)](https://github.com/KiiPlatform/Monaca-Thermometer/blob/master/www/script.js#L129)
+
 [実装例(Callback)](https://github.com/KiiPlatform/Monaca-Thermometer/blob/master-callback/www/script.js#L138)
 
 実装のコツ:
