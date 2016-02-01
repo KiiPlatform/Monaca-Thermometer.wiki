@@ -38,6 +38,21 @@ viで接続先の情報を編集します。
 ```
 [IDとKEYの確認方法](http://documentation.kii.com/ja/guides/devportal/application_console/#アプリの設定)
 
+### Thing設定の確認
+
+```shell
+cat thing.json
+{
+  "VENDOR_ID": "kii-edison-4",
+  "PASSWORD": "設定されたパスワード",
+  "TYPE": "thermometer"
+}
+```
+VENDOR_IDはKii Cloud上でこのEdisonをThingとして認識するために利用する文字列、
+PASSWORDはKii Cloud上のThingにアクセスするためのパスワードです。
+付箋に記載されたEdisonのsshログインと同じ設定になっています。
+今回は変更しないで進めます。
+
 ### デーモンの再起動
 
 設定変更を反映させるためにデーモンを再起動させます。
@@ -65,4 +80,3 @@ active (running) 状態でエラーがないことを確認しましょう。
 developer.kii.com のデータブラウザで確認します。
 
 [確認方法] (https://drive.google.com/file/d/0B3hEvo_AAcJoVnZwU1pNZUlVTEk/view?usp=sharing)
-
