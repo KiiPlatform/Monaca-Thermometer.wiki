@@ -1,3 +1,7 @@
+[2.2] (https://github.com/KiiPlatform/Monaca-Thermometer/wiki/%5BMonaca%E5%8B%89%E5%BC%B7%E4%BC%9A%5D-2.2-%E3%82%B5%E3%82%A4%E3%83%B3%E3%82%A2%E3%83%83%E3%83%97%E5%87%A6%E7%90%86%E3%81%AE%E5%AE%9F%E8%A3%85)
+[2.3] (https://github.com/KiiPlatform/Monaca-Thermometer/wiki/%5BMonaca%E5%8B%89%E5%BC%B7%E4%BC%9A%5D-2.3-%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E5%87%A6%E7%90%86%E3%81%AE%E5%AE%9F%E8%A3%85)
+でログインまたはサインアップをすませ、thing-register.htmlに遷移しています。
+
 ![](https://www.evernote.com/shard/s82/sh/0f7f71e3-b6d7-420b-b690-2abc778e876c/2232fd3d265164d240cfec0414dd85ff/res/730095e3-2e1a-49a1-9524-823fd20068fd/skitch.png?resizeSmall&width=832)
 
 [修正する箇所] (https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L81)
