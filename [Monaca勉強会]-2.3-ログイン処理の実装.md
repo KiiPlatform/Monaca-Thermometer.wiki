@@ -2,7 +2,7 @@
 でサインアップ処理を実装しました。thing-register.html で実行される処理を実装する前に
 ログインの処理も実装しておきましょう。
 
-[修正する箇所](https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L61)
+[修正する箇所](https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L63)
 
 ログイン処理は `KiiUser.authenticate`メソッドを利用します。
 
