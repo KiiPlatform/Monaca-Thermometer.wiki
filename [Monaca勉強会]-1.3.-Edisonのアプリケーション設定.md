@@ -27,7 +27,6 @@ vi app.json
 
 data.jsonを削除し、
 viで接続先の情報を編集します。
-(viを利用したことがない方は講師を呼んでください。)
 
 ```json
 {
@@ -37,6 +36,22 @@ viで接続先の情報を編集します。
 }
 ```
 [IDとKEYの確認方法](http://documentation.kii.com/ja/guides/devportal/application_console/#アプリの設定)
+
+viを利用したことがない場合、scpを利用してPC上のエディタで編集することも可能です。
+
+カレントディレクトリにapp.jsonをダンロード
+```shell
+scp root@10.5.250.154:/home/root/thermal-monitor/app.json .
+```
+
+PC上のエディタでapp.jsonを編集
+
+Edisonに転送
+```shell
+scp app.json root@10.5.250.154:/home/root/thermal-monitor/
+```
+
+(どちらも難しい場合は講師を呼んでください。)
 
 ### Thing設定の確認
 
