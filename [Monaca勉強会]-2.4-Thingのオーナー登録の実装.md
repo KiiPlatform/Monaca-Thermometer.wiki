@@ -17,7 +17,9 @@
 - Note: オーナー登録を行う前に`loadWithVendorThingID()`を呼び出すとThingにアクセスする権限がないのでエラーになります。
 
 - Advanced topic: オーナー登録時にすでにオーナーが登録済みだった場合、REST APIはエラーとして処理します。このエラーは成功した場合と同じように扱います。
-[実装例](https://github.com/KiiPlatform/Monaca-Thermometer/blob/master/www/script.js#L102)
+[実装例(Promise)](https://github.com/KiiPlatform/Monaca-Thermometer/blob/master/www/script.js#L102)
+
+[実装例(Callback)](https://github.com/KiiPlatform/Monaca-Thermometer/blob/master-callback/www/script.js#L115)
 
 Thingのインスタンスを取得し、$scope.thingに設定したら、
 thing-info.htmlに遷移します。
