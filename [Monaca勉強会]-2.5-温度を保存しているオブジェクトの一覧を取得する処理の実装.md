@@ -10,7 +10,7 @@ thing-info.htmlでボタンをクリックした後に温度データの一覧�
 Edisonで動作するプログラムはThingスコープの'temperatures'という名前のバケットに温度データを保存しています。
 温度データは1分ごとに更新され、1時間ごとに新しいオブジェクトが作成されます。
 
-// TODO: 図を挿入する。
+![](https://www.evernote.com/shard/s82/sh/0d272256-d974-4c01-b23d-94391415079e/07cb7b8b6487f7a82ebe0641e6da5ddf/res/5f51e565-fde0-4079-8603-c89a0bd936ba/skitch.png?resizeSmall&width=832)
 
 ここでは'temperatures'バケットから新しい順に最大24時間分の温度データが保存されたオブジェクトをリストする処理を実装します。
 
