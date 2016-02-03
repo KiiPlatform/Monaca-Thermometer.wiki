@@ -1,4 +1,4 @@
-### チュートリアル用のプロジェクトをMonacaの新規プロジェクトとしてインポートします。
+### プロジェクトのインポート
 
 - チュートリアル用のプロジェクトを[ダウンロード](https://github.com/KiiPlatform/Monaca-Thermometer/archive/tutorial.zip
 )します。
