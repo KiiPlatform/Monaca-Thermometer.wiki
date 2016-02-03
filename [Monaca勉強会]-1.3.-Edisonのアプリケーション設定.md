@@ -20,8 +20,8 @@ ssh root@{IPアドレス}
 
 
 ```shell
-rm data.json
 cd thermal-monitor
+rm data.json
 vi app.json
 ```
 
