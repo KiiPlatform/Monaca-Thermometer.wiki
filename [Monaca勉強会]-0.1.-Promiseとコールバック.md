@@ -1,4 +1,4 @@
-<a href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/master/www/script.js" target="_blank">masterブランチ</a>
+<a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/master/www/script.js">masterブランチ</a>
 の実装例ではPromiseを利用して非同期処理を記述しています。
 
 JavascriptのPromiseには幾つかの種類があるのですが、Javascriptの仕様として策定されたES6でも採用されているPromiseA+を採用しています。
@@ -8,7 +8,7 @@ Promiseを利用すると従来のコールバックの問題であった、ネ�
 Promiseには独特のパターンがあるため、Promiseに慣れていない場合は難しさを感じるかもしれません。
 
 KiiSDKではコールバックを利用することも可能ですので、慣れていない場合はコールバックを利用ください。
-[master-callbackブランチ] (https://github.com/KiiPlatform/Monaca-Thermometer/blob/master-callback/www/script.js)
+<a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/master-callback/www/script.js">master-callbackブランチ</a>
 にコールバックを利用した実装例があります。
 
-[APIリファレンス] (http://docs.kii.com/references/js/storage/latest/) には両方の例が記載されています。
+<a target="_blank" href="http://docs.kii.com/references/js/storage/latest/">APIリファレンス</a> には両方の例が記載されています。

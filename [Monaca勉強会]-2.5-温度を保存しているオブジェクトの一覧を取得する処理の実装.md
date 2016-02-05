@@ -1,11 +1,11 @@
-[2.4](https://github.com/KiiPlatform/Monaca-Thermometer/wiki/%5BMonaca%E5%8B%89%E5%BC%B7%E4%BC%9A%5D-2.4-Thing%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E7%99%BB%E9%8C%B2%E3%81%AE%E5%AE%9F%E8%A3%85)
+<a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/wiki/%5BMonaca%E5%8B%89%E5%BC%B7%E4%BC%9A%5D-2.4-Thing%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E7%99%BB%E9%8C%B2%E3%81%AE%E5%AE%9F%E8%A3%85">2.4</a>
 でオーナー登録を済ませ、Thingをロードしました。thing-info.htmlに遷移しています。
 
 ![](https://www.evernote.com/shard/s82/sh/cc25e658-f957-4a59-b9da-c6f772644deb/efd3c2df912f0404b4c28b186f3e9fbf/res/5c8505e9-e1d9-4fda-8b5e-07bc83a3b66a/skitch.png?resizeSmall&width=832)
 
 thing-info.htmlでボタンをクリックした後に温度データの一覧を表示する処理を実装します。
 
-[修正する箇所] (https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L95)
+<a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L95">修正する箇所</a>
 
 Edisonで動作するプログラムはThingスコープの'temperatures'という名前のバケットに温度データを保存しています。
 温度データは1分ごとに更新され、1時間ごとに新しいオブジェクトが作成されます。
@@ -16,9 +16,9 @@ Edisonで動作するプログラムはThingスコープの'temperatures'とい�
 
 バケットのオブジェクトをリストするには、`KiiBucket.executeQuery()`メソッドを利用します。
 
-[実装例(Promise)](https://github.com/KiiPlatform/Monaca-Thermometer/blob/master/www/script.js#L129)
+<a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/master/www/script.js#L129">実装例(Promise)</a>
 
-[実装例(Callback)](https://github.com/KiiPlatform/Monaca-Thermometer/blob/master-callback/www/script.js#L138)
+<a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/master-callback/www/script.js#L138">実装例(Callback)</a>
 
 実装のコツ:
 - Objectの最終更新時刻でクエリの結果をソートする際は'_modified'プロパティを利用します。

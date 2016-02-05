@@ -1,4 +1,5 @@
-勉強会用のアプリケーションは[AngularJS](https://angularjs.org/)と[Onsen UI](http://ja.onsen.io/)を利用して作成しました。
+勉強会用のアプリケーションは<a target="_blank" href="https://angularjs.org/">AngularJS</a>
+と<a target="_blank" href="http://ja.onsen.io/">Onsen UI</a>を利用して作成しました。
 
 初めての方には難しく聞こえるかもしれませんが、
 どちらもとても素晴らしいライブラリで、実際にはこれらを使うことで実装はとても簡単になっています。
@@ -78,7 +79,7 @@ Controllerの説明のところで、
 ```
 
 というのが出てきました。これは何でしょうか。
-[AngularJSの公式のサイト](https://docs.angularjs.org/guide/concepts)では
+<a target="_blank" href="https://docs.angularjs.org/guide/concepts">AngularJSの公式のサイト</a>では
 
 > context where the model is stored so that controllers, directives and expressions can access it
 

@@ -1,5 +1,5 @@
 今回の勉強会ではEdison側で温度センサーから受信した値をアップロードするアプリケーションがセットアップ済みの状態となっています。
-([こちら](http://www.kaoriya.net/blog/2015/08/02/) のアプリケーションがセットアップされています。)
+(<a target="_blank" href="http://www.kaoriya.net/blog/2015/08/02/) のアプリケーションがセットアップされています。">こちら</a>
 
 作成したKiiのアプリケーションと接続するためにKii Cloudのアプリケーション設定を変更しましょう。
 ターミナルソフトウェアを利用して、Edisonに接続します。
@@ -39,7 +39,7 @@ viで接続先の情報を編集します。
     "SITE" : "JP"
 }
 ```
-[IDとKEYの確認方法](http://documentation.kii.com/ja/guides/devportal/application_console/#アプリの設定)
+<a target="_blank" href="http://documentation.kii.com/ja/guides/devportal/application_console/#アプリの設定">IDとKEYの確認方法</a>
 
 viを利用したことがない場合、scpを利用してPC上のエディタで編集することも可能です。
 
@@ -98,4 +98,4 @@ active (running) 状態でエラーがないことを確認しましょう。
 
 developer.kii.com のデータブラウザで確認します。
 
-[確認方法] (https://drive.google.com/file/d/0B3hEvo_AAcJoVnZwU1pNZUlVTEk/view?usp=sharing)
+<a target="_blank" href="https://drive.google.com/file/d/0B3hEvo_AAcJoVnZwU1pNZUlVTEk/view?usp=sharing">確認方法</a>

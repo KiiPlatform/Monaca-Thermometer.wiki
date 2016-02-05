@@ -1,4 +1,4 @@
-[修正する箇所] (https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L43)
+<a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L43">修正する箇所</a>
 
 グラフ表示にはChart.jsをライブラリとして利用しています。
 使い方の詳細についてはここでは詳細には触れません。

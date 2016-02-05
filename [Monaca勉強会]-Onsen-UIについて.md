@@ -1,4 +1,5 @@
-勉強会用のアプリケーションは[AngularJS](https://angularjs.org/)と[Onsen UI](http://ja.onsen.io/)を利用して作成しました。
+勉強会用のアプリケーションは<a target="_blank" href="https://angularjs.org/">AngularJS</a>と
+<a target="_blank" href="http://ja.onsen.io/">Onsen UI</a>を利用して作成しました。
 
 初めての方には難しく聞こえるかもしれませんが、
 どちらもとても素晴らしいライブラリで、実際にはこれらを使うことで実装はとても簡単になっています。
@@ -13,14 +14,14 @@ Onsen UIを利用することで、Mobileアプリケーションに最適なUI�
 
 アプリケーションは処理が失敗した際にアラートダイアログを表示します。
 
-[ons.notification.alert()](http://ja.onsen.io/guide/overview.html#UsingAlert) を使ってエラーを表示しましょう。
+<a target="_blank" href="http://ja.onsen.io/guide/overview.html#UsingAlert">ons.notification.alert()</a> を使ってエラーを表示しましょう。
 
 
 ## 画面遷移
 
 画面遷移には
-[ons-navigator](http://ja.onsen.io/guide/overview.html#PageNavigation) を使用します。
-[こちらの例] (https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L66)
+<a target="_blank" href="http://ja.onsen.io/guide/overview.html#PageNavigation">ons-navigator</a> を使用します。
+<a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/tutorial/www/script.js#L66">こちらの例</a>
 のようにmyNavigator.pushPage()をコールするだけで画面遷移ができます。
 
 とても簡単ですね!
