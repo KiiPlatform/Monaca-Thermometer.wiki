@@ -28,7 +28,7 @@ var app = angular.module('myApp', ['onsen']);
 ```
 
 Moduleとは何でしょうか？
-[AngularJSの公式のサイト](https://docs.angularjs.org/guide/concepts)では
+<a target="_blank" href="https://docs.angularjs.org/guide/concepts">AngularJSの公式のサイト</a>では
 
 > a container for the different parts of an app including controllers, services, filters, directives which configures the Injector
 
@@ -63,7 +63,7 @@ app.controller("AppCtrl", ["$scope", function($scope){
 
 ここでも、'AppCtrl'という名前を介して、ViewとJavascriptの紐付けが行われていますね。
 Controllerとは何でしょうか？
-[AngularJSの公式のサイト](https://docs.angularjs.org/guide/concepts)では
+<a target="_blank" href="https://docs.angularjs.org/guide/concepts">AngularJSの公式のサイト</a>では
 
 > the business logic behind views
 
