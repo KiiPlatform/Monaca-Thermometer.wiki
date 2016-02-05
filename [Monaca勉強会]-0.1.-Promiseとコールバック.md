@@ -1,4 +1,5 @@
-[masterブランチ] (https://github.com/KiiPlatform/Monaca-Thermometer/blob/master/www/script.js) の実装例ではPromiseを利用して非同期処理を記述しています。
+<a href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/master/www/script.js" target="_blank">masterブランチ</a>
+の実装例ではPromiseを利用して非同期処理を記述しています。
 
 JavascriptのPromiseには幾つかの種類があるのですが、Javascriptの仕様として策定されたES6でも採用されているPromiseA+を採用しています。
 
