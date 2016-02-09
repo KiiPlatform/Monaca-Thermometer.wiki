@@ -18,9 +18,9 @@
 
 - Advanced topic: オーナー登録時にすでにオーナーが登録済みだった場合、REST APIはエラーとして処理します。このエラーは成功した場合と同じように扱います。
 
-    <a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/master/www/script.js#L102">実装例(Promise)</a>
+    <a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/master-callback/www/script.js#L115">Callbackを利用した実装例</a>
 
-    <a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/master-callback/www/script.js#L115">実装例(Callback)</a>
+    <a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/master/www/script.js#L102">Promiseを利用した実装例(参考)</a>
 
 Thingのインスタンスを取得し、$scope.thingに設定したら、
 thing-info.htmlに遷移します。
