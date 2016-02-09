@@ -55,7 +55,7 @@ Edisonに転送
 scp app.json root@{edisonのIPアドレス}:/home/root/thermal-monitor/
 ```
 
-(どちらも難しい場合は講師を呼んでください。)
+(どちらも難しい場合は講師またはアシスタントを呼んでください。)
 
 ### Thing設定の確認
 
@@ -96,6 +96,8 @@ active (running) 状態でエラーがないことを確認しましょう。
 
 ### Kii Cloudのコンソールで温度データを確認
 
-developer.kii.com のデータブラウザで確認します。
+ここまでの作業が完了すると、Edisonから温度データのアップロードが開始されます。
+
+developer.kii.com のデータブラウザでアップロードされたデータを確認します。
 
 <a target="_blank" href="https://drive.google.com/file/d/0B3hEvo_AAcJoVnZwU1pNZUlVTEk/view?usp=sharing">確認方法</a>
