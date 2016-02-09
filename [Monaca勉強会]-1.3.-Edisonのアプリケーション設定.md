@@ -26,11 +26,22 @@ ssh root@{IPアドレス}
 ```shell
 cd thermal-monitor
 rm data.json
+```
+data.jsonを削除します。
+(別の接続先アプリで接続したことがある場合の情報が残っているため)
+
+### app.jsonの編集
+
+<a target="_blank" href="http://documentation.kii.com/ja/guides/devportal/application_console/#アプリの設定">IDとKEYの確認方法</a>
+
+
+#### viを利用したことがある方
+
+viで接続先の情報を編集します。
+
+```shell
 vi app.json
 ```
-
-data.jsonを削除し、
-viで接続先の情報を編集します。
 
 ```json
 {
@@ -39,10 +50,13 @@ viで接続先の情報を編集します。
     "SITE" : "JP"
 }
 ```
-<a target="_blank" href="http://documentation.kii.com/ja/guides/devportal/application_console/#アプリの設定">IDとKEYの確認方法</a>
 
-viを利用したことがない場合、scpを利用してPC上のエディタで編集することも可能です。
+#### viを利用したことがない場合
 
+scpを利用してPC上のエディタで編集することも可能です。
+(どちらも難しい場合は講師またはアシスタントを呼んでください。)
+
+##### [Mac/ Linuxの場合]
 カレントディレクトリにapp.jsonをダンロード
 ```shell
 scp root@{edisonのIPアドレス}:/home/root/thermal-monitor/app.json .
@@ -55,7 +69,11 @@ Edisonに転送
 scp app.json root@{edisonのIPアドレス}:/home/root/thermal-monitor/
 ```
 
-(どちらも難しい場合は講師またはアシスタントを呼んでください。)
+##### [Windowsの場合]
+TeraTermを使います。
+
+<a target="_blank" href="https://drive.google.com/file/d/0B3hEvo_AAcJobWJqa2hPRk9YWlk/view?usp=sharing">こちら</a>
+を参照ください。
 
 ### Thing設定の確認
 
