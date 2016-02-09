@@ -10,5 +10,7 @@ Promiseには独特のパターンがあるため、Promiseに慣れていない
 KiiSDKではコールバックを利用することも可能ですので、慣れていない場合はコールバックを利用ください。
 <a target="_blank" href="https://github.com/KiiPlatform/Monaca-Thermometer/blob/master-callback/www/script.js">master-callbackブランチ</a>
 にコールバックを利用した実装例があります。
+以降の説明ではコールバックを利用した実装をメインに進めていきます。
 
+なお、
 <a target="_blank" href="http://docs.kii.com/references/js/storage/latest/">APIリファレンス</a> には両方の例が記載されています。
