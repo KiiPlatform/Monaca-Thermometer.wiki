@@ -9,7 +9,7 @@ Choose a server location は 今回の勉強会ではJapanを選択してくだ�
 
 ### コラボレーターの追加
 
-今回はグループで一つのEdisonをシェアします。グループのメンバーが作成したアプリケーションにアクセスできるようにコラボレーターを設定してください。
+今回はグループで一つのEdisonをシェアします。あなたが作成したアプリケーションにグループのメンバーがアクセスできるようにコラボレーターを設定してください。
 
 <a target="_blank" href="https://drive.google.com/file/d/0B3hEvo_AAcJoU2VEekZyVmFGTUU/view?usp=sharing">設定方法</a>
 
